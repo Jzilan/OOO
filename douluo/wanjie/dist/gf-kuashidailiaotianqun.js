@@ -1,4 +1,4 @@
-// 斗罗远程正文 gf-kuashidailiaotianqun.js 3.5.2
+// 斗罗远程正文 gf-kuashidailiaotianqun.js 3.5.3
 // 斗罗金手指·跨时代聊天群：由 源码/build.py 生成，勿手改。逻辑见 源码/金手指/类型/跨时代聊天群.js，主页面见 源码/金手指/页面/，接线见 源码/金手指/入口.js。
 import { registerMvuSchema } from "https://testingcf.jsdelivr.net/gh/StageDog/tavern_resource/dist/util/mvu_zod.js";
 
